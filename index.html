@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ARSLAN RAJPOT | Birthday</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Pacifico&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Poppins,sans-serif;
+    background:#05000d;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ================= BACKGROUND ================= */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at 20% 20%,rgba(255,0,128,.15),transparent 30%),
+        radial-gradient(circle at 80% 30%,rgba(0,200,255,.13),transparent 30%),
+        radial-gradient(circle at 50% 90%,rgba(130,0,255,.15),transparent 30%);
+    z-index:-3;
+}
+
+.stars{
+    position:fixed;
+    inset:0;
+    z-index:-2;
+    overflow:hidden;
+}
+
+.star{
+    position:absolute;
+    width:3px;
+    height:3px;
+    background:white;
+    border-radius:50%;
+    animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+    from{
+        opacity:.15;
+        transform:scale(.5);
+    }
+    to{
+        opacity:1;
+        transform:scale(1.5);
+    }
+}
+
+/* ================= SECTIONS ================= */
+
+section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    padding:50px 20px;
+}
+
+.container{
+    width:min(1100px,95%);
+    text-align:center;
+}
+
+/* ================= INTRO ================= */
+
+.intro{
+    overflow:hidden;
+}
+
+.intro-small{
+    color:#ff62c8;
+    letter-spacing:7px;
+    font-size:13px;
+    text-transform:uppercase;
+    opacity:0;
+    animation:fadeUp 1s forwards .5s;
+}
+
+.intro h1{
+    font-size:clamp(45px,10vw,110px);
+    font-weight:800;
+    margin:25px 0;
+    line-height:1;
+    background:linear-gradient(
+        90deg,
+        #ff3cac,
+        #784ba0,
+        #2b86c5,
+        #00eaff,
+        #ff3cac
+    );
+    background-size:300%;
+    -webkit-background-clip:text;
+    color:transparent;
+    animation:
+        gradientMove 5s linear infinite,
+        titleIn 1.3s forwards;
+    opacity:0;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0%}
+    100%{background-position:300%}
+}
+
+@keyframes titleIn{
+    from{
+        opacity:0;
+        transform:scale(.7) translateY(50px);
+        filter:blur(20px);
+    }
+    to{
+        opacity:1;
+        transform:scale(1) translateY(0);
+        filter:blur(0);
+    }
+}
+
+.intro-text{
+    color:#aaa4b8;
+    font-size:17px;
+    max-width:650px;
+    margin:auto;
+    opacity:0;
+    animation:fadeUp 1s forwards 1.5s;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+    position:relative;
+    margin-top:35px;
+    padding:16px 32px;
+    border:none;
+    border-radius:50px;
+    color:white;
+    background:linear-gradient(90deg,#ff1493,#7b2cff,#00d9ff);
+    background-size:200%;
+    font-family:Poppins;
+    font-weight:600;
+    cursor:pointer;
+    box-shadow:0 0 30px rgba(255,20,147,.25);
+    transition:.35s;
+    animation:buttonGlow 3s infinite;
+}
+
+.btn:hover{
+    transform:translateY(-5px) scale(1.05);
+    box-shadow:
+        0 0 30px rgba(255,20,147,.5),
+        0 0 60px rgba(0,217,255,.2);
+}
+
+@keyframes buttonGlow{
+    50%{
+        background-position:100%;
+    }
+}
+
+/* ================= SCROLL ================= */
+
+.scroll{
+    position:absolute;
+    bottom:25px;
+    color:#777;
+    font-size:12px;
+    letter-spacing:3px;
+    animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    50%{transform:translateY(10px)}
+}
+
+/* ================= CAKE ================= */
+
+.cake-section{
+    overflow:hidden;
+}
+
+.section-label{
+    color:#ff55b8;
+    letter-spacing:5px;
+    font-size:12px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+.section-title{
+    font-size:clamp(35px,7vw,70px);
+    margin-bottom:35px;
+}
+
+.cake-area{
+    position:relative;
+    width:280px;
+    height:270px;
+    margin:auto;
+}
+
+.cake{
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    width:230px;
+}
+
+.cake-top{
+    height:60px;
+    background:linear-gradient(#ff7abf,#d62c78);
+    border-radius:50%;
+    position:relative;
+    box-shadow:0 10px 30px rgba(255,0,128,.25);
+}
+
+.cake-body{
+    height:100px;
+    background:linear-gradient(90deg,#8b1b50,#ff4d9d,#8b1b50);
+    border-radius:0 0 25px 25px;
+}
+
+.cream{
+    position:absolute;
+    top:40px;
+    left:15px;
+    right:15px;
+    height:30px;
+    background:#fff;
+    border-radius:50%;
+}
+
+.candle{
+    position:absolute;
+    width:15px;
+    height:65px;
+    background:linear-gradient(#fff,#ff6ac1);
+    top:-70px;
+    border-radius:5px;
+}
+
+.candle:nth-child(1){
+    left:65px;
+}
+
+.candle:nth-child(2){
+    left:108px;
+}
+
+.candle:nth-child(3){
+    left:151px;
+}
+
+.flame{
+    position:absolute;
+    width:18px;
+    height:28px;
+    background:linear-gradient(#fff700,#ff7b00);
+    border-radius:50% 50% 50% 0;
+    transform:rotate(45deg);
+    top:-28px;
+    left:-2px;
+    box-shadow:0 0 20px #ff9d00;
+    animation:flame 0.7s infinite alternate;
+}
+
+@keyframes flame{
+    to{
+        transform:rotate(45deg) scale(1.2);
+        opacity:.7;
+    }
+}
+
+/* ================= MESSAGE ================= */
+
+.message-section{
+    background:
+        linear-gradient(
+            rgba(5,0,13,.7),
+            rgba(5,0,13,.7)
+        );
+}
+
+.message-box{
+    position:relative;
+    padding:60px 35px;
+    border-radius:35px;
+    background:rgba(255,255,255,.045);
+    border:1px solid rgba(255,255,255,.12);
+    backdrop-filter:blur(20px);
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.35),
+        inset 0 0 50px rgba(255,255,255,.02);
+    overflow:hidden;
+}
+
+.message-box::before{
+    content:"";
+    position:absolute;
+    width:250px;
+    height:250px;
+    background:#ff1493;
+    filter:blur(100px);
+    opacity:.12;
+    left:-100px;
+    top:-100px;
+}
+
+.message-box h2{
+    font-family:Pacifico,cursive;
+    font-size:clamp(32px,6vw,65px);
+    color:#fff;
+    margin-bottom:25px;
+}
+
+.message-box p{
+    color:#bbb3c4;
+    line-height:2;
+    max-width:750px;
+    margin:auto;
+    font-size:16px;
+}
+
+/* ================= CARDS ================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+    margin-top:45px;
+}
+
+.card{
+    position:relative;
+    padding:40px 25px;
+    min-height:220px;
+    border-radius:25px;
+    background:rgba(255,255,255,.045);
+    border:1px solid rgba(255,255,255,.1);
+    backdrop-filter:blur(15px);
+    transition:.4s;
+    overflow:hidden;
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    background:#ff1493;
+    filter:blur(60px);
+    opacity:.15;
+    top:-30px;
+    right:-30px;
+}
+
+.card:hover{
+    transform:
+        translateY(-15px)
+        rotateX(5deg);
+    border-color:#ff48ad;
+    box-shadow:
+        0 25px 60px rgba(255,0,128,.12);
+}
+
+.card-icon{
+    font-size:50px;
+    margin-bottom:20px;
+    display:inline-block;
+    animation:iconFloat 3s infinite ease-in-out;
+}
+
+.card:nth-child(2) .card-icon{
+    animation-delay:.5s;
+}
+
+.card:nth-child(3) .card-icon{
+    animation-delay:1s;
+}
+
+@keyframes iconFloat{
+    50%{
+        transform:translateY(-10px) rotate(5deg);
+    }
+}
+
+.card h3{
+    font-size:20px;
+    margin-bottom:12px;
+}
+
+.card p{
+    color:#938b9d;
+    line-height:1.7;
+    font-size:14px;
+}
+
+/* ================= BALLOONS ================= */
+
+.balloons{
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.balloon{
+    position:absolute;
+    width:55px;
+    height:70px;
+    border-radius:50% 50% 45% 45%;
+    animation:balloonUp linear infinite;
+    opacity:.8;
+}
+
+.balloon::after{
+    content:"";
+    position:absolute;
+    width:1px;
+    height:100px;
+    background:#777;
+    top:65px;
+    left:50%;
+}
+
+.b1{
+    background:#ff3b9d;
+    left:7%;
+    bottom:-150px;
+    animation-duration:12s;
+}
+
+.b2{
+    background:#00d9ff;
+    left:25%;
+    bottom:-180px;
+    animation-duration:15s;
+    animation-delay:3s;
+}
+
+.b3{
+    background:#8c52ff;
+    right:22%;
+    bottom:-160px;
+    animation-duration:13s;
+    animation-delay:1s;
+}
+
+.b4{
+    background:#ffcc00;
+    right:6%;
+    bottom:-180px;
+    animation-duration:17s;
+    animation-delay:5s;
+}
+
+@keyframes balloonUp{
+    0%{
+        transform:translateY(0) rotate(-5deg);
+    }
+    50%{
+        transform:translateY(-60vh) rotate(5deg);
+    }
+    100%{
+        transform:translateY(-120vh) rotate(-5deg);
+    }
+}
+
+/* ================= FINAL ================= */
+
+.final{
+    overflow:hidden;
+}
+
+.final h2{
+    font-size:clamp(40px,8vw,85px);
+    font-weight:800;
+}
+
+.final-name{
+    font-size:clamp(40px,9vw,100px);
+    font-weight:800;
+    margin:15px 0;
+    background:linear-gradient(
+        90deg,
+        #ff3cac,
+        #784ba0,
+        #2b86c5,
+        #00eaff
+    );
+    background-size:300%;
+    -webkit-background-clip:text;
+    color:transparent;
+    animation:gradientMove 4s linear infinite;
+}
+
+.final-sub{
+    color:#aaa2b4;
+    max-width:650px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* ================= HEARTS ================= */
+
+.heart{
+    position:fixed;
+    bottom:-30px;
+    font-size:20px;
+    pointer-events:none;
+    animation:heartUp linear forwards;
+    z-index:100;
+}
+
+@keyframes heartUp{
+    to{
+        transform:
+            translateY(-110vh)
+            translateX(var(--move))
+            rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* ================= CONFETTI ================= */
+
+.confetti{
+    position:fixed;
+    top:-20px;
+    width:10px;
+    height:16px;
+    z-index:999;
+    animation:confettiFall linear forwards;
+}
+
+@keyframes confettiFall{
+    to{
+        transform:
+            translateY(110vh)
+            rotate(900deg);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:750px){
+
+    section{
+        padding:40px 15px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .message-box{
+        padding:45px 22px;
+    }
+
+    .cake-area{
+        transform:scale(.85);
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- STARS -->
+<div class="stars" id="stars"></div>
+
+
+<!-- BALLOONS -->
+<div class="balloons">
+    <div class="balloon b1"></div>
+    <div class="balloon b2"></div>
+    <div class="balloon b3"></div>
+    <div class="balloon b4"></div>
+</div>
+
+
+<!-- ================= INTRO ================= -->
+
+<section class="intro" id="intro">
+
+    <div class="container">
+
+        <div class="intro-small">
+            A SPECIAL DIGITAL SURPRISE
+        </div>
+
+        <h1>
+            ARSLAN<br>
+            RAJPOT
+        </h1>
+
+        <p class="intro-text">
+            This page isn't just a website...
+            it's a little birthday experience created
+            for someone special.
+        </p>
+
+        <button class="btn" onclick="scrollToSection('cake')">
+            ✨ ENTER THE EXPERIENCE
+        </button>
+
+    </div>
+
+    <div class="scroll">
+        SCROLL ↓
+    </div>
+
+</section>
+
+
+<!-- ================= CAKE ================= -->
+
+<section id="cake" class="cake-section">
+
+    <div class="container">
+
+        <div class="section-label">
+            THE CELEBRATION BEGINS
+        </div>
+
+        <h2 class="section-title">
+            Make a <span style="color:#ff4cae">Wish</span> 🎂
+        </h2>
+
+        <div class="cake-area">
+
+            <div class="cake">
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="cake-top">
+                    <div class="cream"></div>
+                </div>
+
+                <div class="cake-body"></div>
+
+            </div>
+
+        </div>
+
+        <p class="intro-text" style="opacity:1;animation:none">
+            Close your eyes for a second...
+            make a wish...
+            and let this year be your best chapter yet. ✨
+        </p>
+
+        <button class="btn" onclick="scrollToSection('message')">
+            CONTINUE ✨
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MESSAGE ================= -->
+
+<section id="message" class="message-section">
+
+    <div class="container">
+
+        <div class="section-label">
+            A LITTLE MESSAGE
+        </div>
+
+        <div class="message-box">
+
+            <h2>
+                Hey, ARSLAN RAJPOT ❤️
+            </h2>
+
+            <p>
+                Today is your day.
+                A day to celebrate another year,
+                another chapter and all the possibilities
+                waiting ahead.
+            </p>
+
+            <br>
+
+            <p>
+                May your days be filled with happiness,
+                your efforts turn into success,
+                and your future become even better
+                than you imagined.
+            </p>
+
+            <br>
+
+            <p>
+                Keep smiling, keep learning,
+                keep chasing your dreams
+                and most importantly...
+                keep being yourself. ✨
+            </p>
+
+            <button class="btn" onclick="scrollToSection('memories')">
+                NEXT ✨
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CARDS ================= -->
+
+<section id="memories">
+
+    <div class="container">
+
+        <div class="section-label">
+            BIRTHDAY MODE
+        </div>
+
+        <h2 class="section-title">
+            Three Things <span style="color:#00d9ff">For You</span>
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="card-icon">
+                    🚀
+                </div>
+
+                <h3>
+                    BIG DREAMS
+                </h3>
+
+                <p>
+                    May every dream you are working
+                    towards slowly become reality.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    ✨
+                </div>
+
+                <h3>
+                    GOOD VIBES
+                </h3>
+
+                <p>
+                    More laughter, more unforgettable
+                    moments and more reasons to smile.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    🏆
+                </div>
+
+                <h3>
+                    SUCCESS
+                </h3>
+
+                <p>
+                    May your hard work take you exactly
+                    where you want to go.
+                </p>
+
+            </div>
+
+        </div>
+
+        <button class="btn" onclick="scrollToSection('final')">
+            ONE LAST THING ❤️
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FINAL ================= -->
+
+<section id="final" class="final">
+
+    <div class="container">
+
+        <div class="section-label">
+            FINAL MESSAGE
+        </div>
+
+        <h2>
+            HAPPY BIRTHDAY
+        </h2>
+
+        <div class="final-name">
+            ARSLAN RAJPOT
+        </div>
+
+        <p class="final-sub">
+            May this new chapter bring you
+            happiness, success, amazing memories
+            and countless reasons to be proud of yourself.
+        </p>
+
+        <button class="btn" onclick="celebrate()">
+            🎉 CELEBRATE
+        </button>
+
+    </div>
+
+</section>
+
+
+<script>
+
+/* ================= STARS ================= */
+
+const stars = document.getElementById("stars");
+
+for(let i=0;i<140;i++){
+
+    const star=document.createElement("div");
+
+    star.className="star";
+
+    star.style.left=Math.random()*100+"%";
+    star.style.top=Math.random()*100+"%";
+
+    star.style.animationDelay=
+        Math.random()*3+"s";
+
+    star.style.animationDuration=
+        (1+Math.random()*3)+"s";
+
+    stars.appendChild(star);
+}
+
+
+/* ================= NAVIGATION ================= */
+
+function scrollToSection(id){
+
+    document.getElementById(id)
+        .scrollIntoView({
+            behavior:"smooth"
+        });
+
+}
+
+
+/* ================= HEARTS ================= */
+
+function createHearts(){
+
+    setInterval(()=>{
+
+        const heart=document.createElement("div");
+
+        heart.className="heart";
+
+        heart.innerHTML=
+            ["❤️","💖","💕","✨","💗"]
+            [Math.floor(Math.random()*5)];
+
+        heart.style.left=
+            Math.random()*100+"vw";
+
+        heart.style.setProperty(
+            "--move",
+            (Math.random()*200-100)+"px"
+        );
+
+        heart.style.animationDuration=
+            (4+Math.random()*5)+"s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(()=>{
+            heart.remove();
+        },9000);
+
+    },700);
+
+}
+
+createHearts();
+
+
+/* ================= CELEBRATION ================= */
+
+function celebrate(){
+
+    /* CONFETTI */
+
+    for(let i=0;i<180;i++){
+
+        const piece=
+            document.createElement("div");
+
+        piece.className="confetti";
+
+        piece.style.left=
+            Math.random()*100+"vw";
+
+        piece.style.animationDuration=
+            (2+Math.random()*4)+"s";
+
+        piece.style.background=
+            [
+                "#ff1493",
+                "#00d9ff",
+                "#7b2cff",
+                "#ffd700",
+                "#4dff9a",
+                "#ffffff"
+            ][Math.floor(Math.random()*6)];
+
+        piece.style.transform=
+            "rotate("+Math.random()*360+"deg)";
+
+        document.body.appendChild(piece);
+
+        setTimeout(()=>{
+            piece.remove();
+        },7000);
+
+    }
+
+    /* BIG MESSAGE */
+
+    setTimeout(()=>{
+
+        alert(
+            "🎉 HAPPY BIRTHDAY ARSLAN RAJPOT! 🎂\n\n" +
+            "May your year be amazing! ❤️✨"
+        );
+
+    },500);
+
+}
+
+</script>
+
+</body>
+</html>
